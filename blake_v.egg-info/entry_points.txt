@@ -1,0 +1,3 @@
+[console_scripts]
+blake-v = blakev.cli:main
+vkey = blakev.vkey:vkey_main

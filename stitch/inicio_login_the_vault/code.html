@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>THE VAULT | Secure Access</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&amp;family=Manrope:wght@400;500;600&amp;family=Space_Grotesk:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "tertiary-container": "#f3953a",
+                        "surface": "#0c0c1f",
+                        "surface-variant": "#23233f",
+                        "surface-container-low": "#111127",
+                        "primary-fixed": "#2efd7c",
+                        "on-primary-container": "#005322",
+                        "surface-container-high": "#1d1d37",
+                        "on-secondary-fixed-variant": "#7125b5",
+                        "primary": "#3fff81",
+                        "on-secondary-fixed": "#4f0089",
+                        "secondary-fixed": "#e5c6ff",
+                        "secondary": "#c080ff",
+                        "on-secondary-container": "#e4c4ff",
+                        "background": "#0c0c1f",
+                        "on-tertiary-fixed": "#291200",
+                        "on-error": "#450900",
+                        "secondary-dim": "#c080ff",
+                        "on-background": "#e5e3ff",
+                        "error": "#ff7351",
+                        "on-surface-variant": "#aaa8c3",
+                        "primary-container": "#0cf172",
+                        "surface-bright": "#292948",
+                        "surface-tint": "#3fff81",
+                        "surface-container-highest": "#23233f",
+                        "inverse-on-surface": "#53536a",
+                        "surface-container-lowest": "#000000",
+                        "tertiary": "#ffa44f",
+                        "on-tertiary": "#552c00",
+                        "on-tertiary-fixed-variant": "#592e00",
+                        "outline-variant": "#46465c",
+                        "on-tertiary-container": "#462300",
+                        "on-primary-fixed-variant": "#00662c",
+                        "error-dim": "#d53d18",
+                        "on-surface": "#e5e3ff",
+                        "error-container": "#b92902",
+                        "on-primary-fixed": "#00461c",
+                        "inverse-surface": "#fcf8ff",
+                        "tertiary-fixed-dim": "#e98d32",
+                        "surface-container": "#17172f",
+                        "outline": "#74738b",
+                        "primary-dim": "#00ee70",
+                        "primary-fixed-dim": "#00ee70",
+                        "secondary-fixed-dim": "#dbb4ff",
+                        "tertiary-dim": "#e3882d",
+                        "on-primary": "#005d27",
+                        "on-secondary": "#33005b",
+                        "inverse-primary": "#006e30",
+                        "tertiary-fixed": "#f99a3f",
+                        "secondary-container": "#6614aa",
+                        "on-error-container": "#ffd2c8",
+                        "surface-dim": "#0c0c1f"
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Manrope"],
+                        "label": ["Space Grotesk"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bloom-primary {
+            filter: drop-shadow(0 0 8px rgba(63, 255, 129, 0.4));
+        }
+        .bloom-secondary {
+            filter: drop-shadow(0 0 8px rgba(192, 128, 255, 0.4));
+        }
+        .bg-mesh {
+            background-color: #0c0c1f;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(192, 128, 255, 0.05) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(63, 255, 129, 0.05) 0px, transparent 50%);
+        }
+        .glass-panel {
+            background: rgba(35, 35, 63, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30 min-h-screen flex flex-col overflow-hidden bg-mesh">
+<!-- Hero Branding Section -->
+<header class="pt-16 pb-8 flex flex-col items-center justify-center relative z-10">
+<div class="mb-2">
+<span class="material-symbols-outlined text-primary text-4xl bloom-primary" style="font-variation-settings: 'FILL' 1;">security</span>
+</div>
+<h1 class="font-headline font-extrabold text-4xl tracking-tighter text-on-surface">
+            THE VAULT
+        </h1>
+<p class="font-label text-xs uppercase tracking-[0.3em] text-on-surface-variant mt-2">
+            Quantum Encryption Active
+        </p>
+</header>
+<!-- Main Interaction Canvas -->
+<main class="flex-grow flex flex-col items-center justify-center px-8 relative z-10">
+<!-- Biometric Scan Target -->
+<div class="relative group cursor-pointer mb-12">
+<!-- Decorative Orbit Rings -->
+<div class="absolute inset-0 rounded-full border border-primary/10 scale-150 animate-[ping_3s_infinite]"></div>
+<div class="absolute inset-0 rounded-full border border-secondary/20 scale-125"></div>
+<!-- Main Scanner Button -->
+<div class="w-32 h-32 rounded-full glass-panel border border-outline-variant/15 flex items-center justify-center relative overflow-hidden shadow-[0_0_40px_rgba(63,255,129,0.1)] active:scale-95 transition-transform duration-200">
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/5 to-transparent"></div>
+<span class="material-symbols-outlined text-primary text-6xl bloom-primary" style="font-variation-settings: 'FILL' 0; font-weight: 200;">fingerprint</span>
+<!-- Scanning Line Effect -->
+<div class="absolute top-0 left-0 w-full h-[2px] bg-primary/40 shadow-[0_0_10px_#3fff81] translate-y-[-100%] animate-[bounce_2s_infinite]"></div>
+</div>
+<p class="font-label text-[10px] text-center mt-6 uppercase tracking-widest text-primary bloom-primary opacity-80">
+                Tap to Scan Biometrics
+            </p>
+</div>
+<!-- PIN Input Visualization -->
+<div class="flex flex-col items-center w-full max-w-xs">
+<div class="flex gap-4 mb-4">
+<!-- Filled State -->
+<div class="w-4 h-4 rounded-full bg-primary shadow-[0_0_12px_rgba(63,255,129,0.6)]"></div>
+<!-- Empty States -->
+<div class="w-4 h-4 rounded-full bg-surface-container-highest border border-outline-variant/30"></div>
+<div class="w-4 h-4 rounded-full bg-surface-container-highest border border-outline-variant/30"></div>
+<div class="w-4 h-4 rounded-full bg-surface-container-highest border border-outline-variant/30"></div>
+</div>
+<p class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant">Enter Security PIN</p>
+</div>
+</main>
+<!-- Numeric Keypad Section (Bottom Sheet Style) -->
+<section class="glass-panel border-t border-outline-variant/10 rounded-t-[2.5rem] pt-10 pb-12 px-10 relative z-20">
+<!-- Subtle handle for "sheet" feel -->
+<div class="absolute top-4 left-1/2 -translate-x-1/2 w-12 h-1 bg-outline-variant/20 rounded-full"></div>
+<div class="grid grid-cols-3 gap-y-6 gap-x-8 max-w-sm mx-auto">
+<!-- Row 1 -->
+<button class="h-16 flex items-center justify-center font-headline text-2xl font-bold text-on-surface hover:text-primary transition-colors active:scale-90 duration-150">1</button>
+<button class="h-16 flex items-center justify-center font-headline text-2xl font-bold text-on-surface hover:text-primary transition-colors active:scale-90 duration-150">2</button>
+<button class="h-16 flex items-center justify-center font-headline text-2xl font-bold text-on-surface hover:text-primary transition-colors active:scale-90 duration-150">3</button>
+<!-- Row 2 -->
+<button class="h-16 flex items-center justify-center font-headline text-2xl font-bold text-on-surface hover:text-primary transition-colors active:scale-90 duration-150">4</button>
+<button class="h-16 flex items-center justify-center font-headline text-2xl font-bold text-on-surface hover:text-primary transition-colors active:scale-90 duration-150">5</button>
+<button class="h-16 flex items-center justify-center font-headline text-2xl font-bold text-on-surface hover:text-primary transition-colors active:scale-90 duration-150">6</button>
+<!-- Row 3 -->
+<button class="h-16 flex items-center justify-center font-headline text-2xl font-bold text-on-surface hover:text-primary transition-colors active:scale-90 duration-150">7</button>
+<button class="h-16 flex items-center justify-center font-headline text-2xl font-bold text-on-surface hover:text-primary transition-colors active:scale-90 duration-150">8</button>
+<button class="h-16 flex items-center justify-center font-headline text-2xl font-bold text-on-surface hover:text-primary transition-colors active:scale-90 duration-150">9</button>
+<!-- Row 4 -->
+<button class="h-16 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary opacity-60">face</span>
+</button>
+<button class="h-16 flex items-center justify-center font-headline text-2xl font-bold text-on-surface hover:text-primary transition-colors active:scale-90 duration-150">0</button>
+<button class="h-16 flex items-center justify-center">
+<span class="material-symbols-outlined text-error/80">backspace</span>
+</button>
+</div>
+<div class="mt-8 flex justify-center">
+<button class="font-label text-[10px] uppercase tracking-widest text-secondary bloom-secondary font-bold">
+                Emergency Recovery
+            </button>
+</div>
+</section>
+<!-- Decorative Elements -->
+<div class="fixed top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary/5 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="fixed bottom-[-5%] right-[-5%] w-[30%] h-[30%] bg-secondary/5 rounded-full blur-[80px] pointer-events-none"></div>
+</body></html>

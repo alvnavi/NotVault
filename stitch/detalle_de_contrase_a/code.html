@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Vault - Account Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&amp;family=Manrope:wght@400;500;600&amp;family=Space_Grotesk:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-container": "#f3953a",
+              "surface": "#0c0c1f",
+              "surface-variant": "#23233f",
+              "surface-container-low": "#111127",
+              "primary-fixed": "#2efd7c",
+              "on-primary-container": "#005322",
+              "surface-container-high": "#1d1d37",
+              "on-secondary-fixed-variant": "#7125b5",
+              "primary": "#3fff81",
+              "on-secondary-fixed": "#4f0089",
+              "secondary-fixed": "#e5c6ff",
+              "secondary": "#c080ff",
+              "on-secondary-container": "#e4c4ff",
+              "background": "#0c0c1f",
+              "on-tertiary-fixed": "#291200",
+              "on-error": "#450900",
+              "secondary-dim": "#c080ff",
+              "on-background": "#e5e3ff",
+              "error": "#ff7351",
+              "on-surface-variant": "#aaa8c3",
+              "primary-container": "#0cf172",
+              "surface-bright": "#292948",
+              "surface-tint": "#3fff81",
+              "surface-container-highest": "#23233f",
+              "inverse-on-surface": "#53536a",
+              "surface-container-lowest": "#000000",
+              "tertiary": "#ffa44f",
+              "on-tertiary": "#552c00",
+              "on-tertiary-fixed-variant": "#592e00",
+              "outline-variant": "#46465c",
+              "on-tertiary-container": "#462300",
+              "on-primary-fixed-variant": "#00662c",
+              "error-dim": "#d53d18",
+              "on-surface": "#e5e3ff",
+              "error-container": "#b92902",
+              "on-primary-fixed": "#00461c",
+              "inverse-surface": "#fcf8ff",
+              "tertiary-fixed-dim": "#e98d32",
+              "surface-container": "#17172f",
+              "outline": "#74738b",
+              "primary-dim": "#00ee70",
+              "primary-fixed-dim": "#00ee70",
+              "secondary-fixed-dim": "#dbb4ff",
+              "tertiary-dim": "#e3882d",
+              "on-primary": "#005d27",
+              "on-secondary": "#33005b",
+              "inverse-primary": "#006e30",
+              "tertiary-fixed": "#f99a3f",
+              "secondary-container": "#6614aa",
+              "on-error-container": "#ffd2c8",
+              "surface-dim": "#0c0c1f"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Manrope"],
+              "label": ["Space Grotesk"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-panel {
+        background: rgba(35, 35, 63, 0.4);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+      }
+      .security-glow {
+        box-shadow: 0 0 20px rgba(63, 255, 129, 0.15);
+      }
+      .ease-spring {
+        transition-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#0c0c1f] dark:bg-[#0c0c1f] border-b border-[#46465c]/15 shadow-[0_0_15px_rgba(63,255,129,0.08)]">
+<div class="flex items-center gap-3">
+<button class="p-2 rounded-full hover:bg-[#23233f]/40 transition-colors active:scale-95 duration-200 ease-spring text-[#e5e3ff]/60">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-emerald-400">security</span>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold tracking-tight text-lg text-emerald-400">THE VAULT</h1>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-[#23233f]/40 transition-colors active:scale-95 duration-200 ease-spring text-[#e5e3ff]/60">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<!-- Brand Identity Section -->
+<div class="flex flex-col items-center mb-10">
+<div class="w-24 h-24 bg-surface-container rounded-full flex items-center justify-center mb-4 relative p-1">
+<div class="absolute inset-0 rounded-full bg-gradient-to-tr from-primary/20 to-secondary/20 blur-xl opacity-50"></div>
+<div class="w-full h-full rounded-full bg-surface-container-high flex items-center justify-center z-10 overflow-hidden">
+<img alt="Google Logo" class="w-12 h-12 grayscale-[0.2]" data-alt="clean minimalist google colorful logo icon centered on a deep navy textured circular background with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGSE5ykZMsD2hmdd6vp1h7Gpyvp0MbsZlabi5u4Hay2_PP-7236eFj6JxDnE3DGBEMPtQGooj6CpyXOd1cwJbqt1ywjN7Y8LPsCTXRyf70AXmTS1fn15nfLyzfdNsKf5VfYahO4o7CPdzHlJko1vADLX75AePUnGQmNOf_0cLG1lZv-qeD1x8F3ieGiDRGCIse4IEUqsMHy_WApz-E0G4x3Enx1ElDDs8jinTQY5Hrl5HMNc91Gow0dNKpjmFSWSUwAk-hPkYJJw"/>
+</div>
+</div>
+<h2 class="font-headline font-extrabold text-3xl tracking-tight text-on-surface mb-1">Google</h2>
+<p class="font-label text-xs uppercase tracking-[0.2em] text-on-surface-variant">Primary Account</p>
+</div>
+<!-- Details Container -->
+<div class="glass-panel border border-outline-variant/15 rounded-3xl p-8 space-y-8 security-glow">
+<!-- Username Field -->
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant ml-1">Account Username</label>
+<div class="flex items-center justify-between bg-surface-container-highest rounded-2xl p-4 group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant">person</span>
+<span class="font-medium text-lg">alex.rivera@google.com</span>
+</div>
+<button class="text-primary p-2 rounded-xl hover:bg-primary/10 transition-colors active:scale-90">
+<span class="material-symbols-outlined">content_copy</span>
+</button>
+</div>
+</div>
+<!-- Password Field -->
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant ml-1">Access Credential</label>
+<div class="flex items-center justify-between bg-surface-container-highest rounded-2xl p-4 group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant">key</span>
+<span class="font-mono text-xl tracking-[0.3em] mt-1">••••••••••••••••</span>
+</div>
+<div class="flex items-center gap-1">
+<button class="text-on-surface-variant p-2 rounded-xl hover:bg-surface-bright transition-colors active:scale-90">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+<button class="text-primary p-2 rounded-xl hover:bg-primary/10 transition-colors active:scale-90">
+<span class="material-symbols-outlined">content_copy</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Security Strength Meter -->
+<div class="space-y-4 pt-4">
+<div class="flex justify-between items-end">
+<div class="space-y-1">
+<h3 class="font-headline font-bold text-on-surface">Security Integrity</h3>
+<p class="font-label text-[10px] uppercase text-primary tracking-widest flex items-center gap-1">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">verified</span>
+                            Very Strong
+                        </p>
+</div>
+<span class="font-label text-sm text-primary">98/100</span>
+</div>
+<div class="h-3 w-full bg-surface-container-low rounded-full overflow-hidden flex gap-1 p-[2px]">
+<div class="h-full w-1/4 rounded-full bg-primary/20"></div>
+<div class="h-full w-1/4 rounded-full bg-primary/40"></div>
+<div class="h-full w-1/4 rounded-full bg-primary/70 shadow-[0_0_10px_rgba(63,255,129,0.4)]"></div>
+<div class="h-full w-[23%] rounded-full bg-primary shadow-[0_0_15px_rgba(63,255,129,0.6)]"></div>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                    Last changed 42 days ago. This password uses high-entropy characters and was not found in any known data breaches.
+                </p>
+</div>
+</div>
+<!-- Actions -->
+<div class="grid grid-cols-2 gap-4 mt-8">
+<button class="flex items-center justify-center gap-2 py-4 px-6 rounded-full bg-gradient-to-br from-primary to-primary-container text-on-primary font-headline font-bold hover:brightness-110 active:scale-95 transition-all shadow-[0_8px_24px_rgba(63,255,129,0.2)]">
+<span class="material-symbols-outlined text-xl">edit</span>
+                Edit Details
+            </button>
+<button class="flex items-center justify-center gap-2 py-4 px-6 rounded-full glass-panel border border-error/20 text-error font-headline font-bold hover:bg-error/10 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl">delete</span>
+                Delete
+            </button>
+</div>
+<!-- Metadata Bento Info -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+<div class="glass-panel border border-outline-variant/10 rounded-2xl p-5 flex items-start gap-4">
+<div class="p-2 bg-secondary/10 rounded-lg">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">history</span>
+</div>
+<div>
+<h4 class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant mb-1">Created</h4>
+<p class="text-on-surface font-medium">October 12, 2023</p>
+</div>
+</div>
+<div class="glass-panel border border-outline-variant/10 rounded-2xl p-5 flex items-start gap-4">
+<div class="p-2 bg-tertiary/10 rounded-lg">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">sync</span>
+</div>
+<div>
+<h4 class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant mb-1">Auto-Fill</h4>
+<p class="text-on-surface font-medium">Enabled on 4 devices</p>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-[#111127]/80 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,0,0,0.5)] bg-gradient-to-t from-transparent to-[#46465c]/10 rounded-t-2xl">
+<a class="flex flex-col items-center justify-center text-emerald-400 bg-emerald-400/10 rounded-xl px-4 py-1 blur-[0.5px] active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">lock</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest mt-1">Vault</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#e5e3ff]/50 px-4 py-1 hover:text-emerald-300 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">rebase_edit</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest mt-1">Generator</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#e5e3ff]/50 px-4 py-1 hover:text-emerald-300 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">verified_user</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest mt-1">Security</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#e5e3ff]/50 px-4 py-1 hover:text-emerald-300 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest mt-1">Settings</span>
+</a>
+</nav>
+</body></html>

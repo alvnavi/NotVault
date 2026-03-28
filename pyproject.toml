@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blake-v"
+version = "1.0.0"
+description = "Blake-V Protocol: Volumetric Integrity Hashing"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Blake-V Team"}
+]
+requires-python = ">=3.8"
+dependencies = [
+    "blake3>=1.0.0",
+    "pyperclip>=1.8.0",
+    "cryptography>=41.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+]
+
+[project.scripts]
+blake-v = "blakev.cli:main"
+vkey = "blakev.vkey:vkey_main"
+
+[project.urls]
+Homepage = "https://github.com/blake-v/blake-v"
+Repository = "https://github.com/blake-v/blake-v"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["blakev*"]
+
+[tool.pytest.ini_options]
+testpaths = ["test_blakev.py"]
+python_files = ["test_*.py"]

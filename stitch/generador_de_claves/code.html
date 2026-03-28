@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Manrope:wght@400;500;600&amp;family=Space_Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-container": "#f3953a",
+              "surface": "#0c0c1f",
+              "surface-variant": "#23233f",
+              "surface-container-low": "#111127",
+              "primary-fixed": "#2efd7c",
+              "on-primary-container": "#005322",
+              "surface-container-high": "#1d1d37",
+              "on-secondary-fixed-variant": "#7125b5",
+              "primary": "#3fff81",
+              "on-secondary-fixed": "#4f0089",
+              "secondary-fixed": "#e5c6ff",
+              "secondary": "#c080ff",
+              "on-secondary-container": "#e4c4ff",
+              "background": "#0c0c1f",
+              "on-tertiary-fixed": "#291200",
+              "on-error": "#450900",
+              "secondary-dim": "#c080ff",
+              "on-background": "#e5e3ff",
+              "error": "#ff7351",
+              "on-surface-variant": "#aaa8c3",
+              "primary-container": "#0cf172",
+              "surface-bright": "#292948",
+              "surface-tint": "#3fff81",
+              "surface-container-highest": "#23233f",
+              "inverse-on-surface": "#53536a",
+              "surface-container-lowest": "#000000",
+              "tertiary": "#ffa44f",
+              "on-tertiary": "#552c00",
+              "on-tertiary-fixed-variant": "#592e00",
+              "outline-variant": "#46465c",
+              "on-tertiary-container": "#462300",
+              "on-primary-fixed-variant": "#00662c",
+              "error-dim": "#d53d18",
+              "on-surface": "#e5e3ff",
+              "error-container": "#b92902",
+              "on-primary-fixed": "#00461c",
+              "inverse-surface": "#fcf8ff",
+              "tertiary-fixed-dim": "#e98d32",
+              "surface-container": "#17172f",
+              "outline": "#74738b",
+              "primary-dim": "#00ee70",
+              "primary-fixed-dim": "#00ee70",
+              "secondary-fixed-dim": "#dbb4ff",
+              "tertiary-dim": "#e3882d",
+              "on-primary": "#005d27",
+              "on-secondary": "#33005b",
+              "inverse-primary": "#006e30",
+              "tertiary-fixed": "#f99a3f",
+              "secondary-container": "#6614aa",
+              "on-error-container": "#ffd2c8",
+              "surface-dim": "#0c0c1f"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Manrope"],
+              "label": ["Space Grotesk"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glow-primary {
+            box-shadow: 0 0 15px rgba(63, 255, 129, 0.15);
+        }
+        .glass-panel {
+            backdrop-filter: blur(20px);
+            background: rgba(35, 35, 63, 0.4);
+        }
+        /* Custom Range Slider Styling */
+        input[type=range] {
+            -webkit-appearance: none;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 6px;
+            background: #17172f;
+            border-radius: 9999px;
+            border: 1px solid rgba(70, 70, 92, 0.15);
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background: #3fff81;
+            margin-top: -8px;
+            box-shadow: 0 0 12px rgba(63, 255, 129, 0.6);
+            cursor: pointer;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body min-h-screen selection:bg-primary/30 selection:text-primary">
+<!-- Top Navigation Shell -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#0c0c1f] dark:bg-[#0c0c1f] border-b border-[#46465c]/15 shadow-[0_0_15px_rgba(63,255,129,0.08)]">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">security</span>
+<span class="text-xl font-black text-[#e5e3ff] tracking-tighter font-headline">THE VAULT</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-xl hover:bg-[#23233f]/40 transition-colors active:scale-95 duration-200 text-[#e5e3ff]/60">
+<span class="material-symbols-outlined">search</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden border border-outline-variant/30">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="minimalist avatar of a tech professional with short dark hair and modern glasses on a purple background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfdjjPEOnYJcz2_UBA_n1hXTv1nBkLLKPPZppor-6eq0xMvOSPBZZBqnecZyw1a5tmGLJlRpKrM1SyAirKpVqGDBecNqG_3Xt5eMpo_1fTPrbSN5l5vWAjla7p980IeSKriKYyuYzFlJ_uJ_zEPHua8BDM9meykZTxOZisfuB5qyXQABNyjLE6_CFFZks5yKJUKbs_bxgJUBOgnFBkPz8SKK23fCwrJ4hezJAxzYM2Qe5VtZxznHdKULphDWr5QxPhb_SJnLNKjA"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-4 max-w-4xl mx-auto">
+<!-- Hero Section / Title -->
+<section class="mb-10 text-center md:text-left">
+<h1 class="font-headline font-extrabold text-4xl md:text-5xl tracking-tight mb-2 text-on-surface">
+                Cipher <span class="text-primary italic">Forge</span>
+</h1>
+<p class="font-label text-sm uppercase tracking-[0.2em] text-on-surface-variant opacity-70">Military Grade Entropy Generation</p>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+<!-- Left Column: Primary Interaction (Bento Style) -->
+<div class="lg:col-span-8 space-y-6">
+<!-- Main Display Card -->
+<div class="surface-container-low rounded-3xl p-8 border border-outline-variant/10 shadow-2xl relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 blur-[60px] rounded-full -mr-16 -mt-16"></div>
+<label class="font-label text-[10px] uppercase tracking-widest text-primary mb-6 block">Current Output</label>
+<div class="flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="w-full">
+<span class="font-label text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight break-all text-on-surface selection:bg-primary selection:text-surface">
+                                vN#7pQ@x<span class="text-primary animate-pulse">_</span>
+</span>
+</div>
+<div class="flex flex-row md:flex-col gap-3 shrink-0">
+<button class="w-14 h-14 rounded-2xl bg-primary text-on-primary-container flex items-center justify-center shadow-[0_0_20px_rgba(63,255,129,0.3)] hover:scale-105 active:scale-95 transition-all duration-300 group/btn">
+<span class="material-symbols-outlined text-3xl group-active/btn:rotate-180 transition-transform duration-500">refresh</span>
+</button>
+<button class="w-14 h-14 rounded-2xl bg-surface-container-high border border-outline-variant/30 text-on-surface flex items-center justify-center hover:bg-surface-bright transition-colors active:scale-95">
+<span class="material-symbols-outlined text-2xl">content_copy</span>
+</button>
+</div>
+</div>
+<!-- Entropy Meter -->
+<div class="mt-10">
+<div class="flex justify-between items-end mb-2">
+<span class="font-label text-[10px] uppercase text-on-surface-variant">Security Strength</span>
+<span class="font-label text-sm text-primary">STRONGER THAN EVER</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden flex gap-1">
+<div class="h-full w-1/4 bg-primary rounded-full"></div>
+<div class="h-full w-1/4 bg-primary rounded-full"></div>
+<div class="h-full w-1/4 bg-primary rounded-full"></div>
+<div class="h-full w-1/4 bg-primary/20 rounded-full"></div>
+</div>
+</div>
+</div>
+<!-- Parameters Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Length Slider -->
+<div class="surface-container rounded-2xl p-6 border border-outline-variant/5">
+<div class="flex justify-between items-center mb-6">
+<span class="font-label text-xs uppercase tracking-widest text-on-surface-variant">Length</span>
+<span class="text-2xl font-headline font-bold text-on-surface">24</span>
+</div>
+<input class="w-full h-6 cursor-pointer" max="32" min="8" type="range" value="24"/>
+<div class="flex justify-between mt-2 font-label text-[10px] text-outline">
+<span>08</span>
+<span>32</span>
+</div>
+</div>
+<!-- Quick Presets Card -->
+<div class="surface-container rounded-2xl p-6 border border-outline-variant/5 flex flex-col justify-between">
+<span class="font-label text-xs uppercase tracking-widest text-on-surface-variant mb-4 block">Security Presets</span>
+<div class="flex gap-2">
+<button class="flex-1 py-2 rounded-xl bg-surface-container-high border border-outline-variant/20 text-[11px] font-label uppercase tracking-tighter hover:border-secondary/50 transition-colors">Standard</button>
+<button class="flex-1 py-2 rounded-xl bg-secondary/10 border border-secondary/30 text-secondary text-[11px] font-label uppercase tracking-tighter">Paranoid</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Toggles & Stats -->
+<div class="lg:col-span-4 space-y-6">
+<!-- Toggles Card -->
+<div class="surface-container rounded-3xl p-6 border border-outline-variant/10">
+<h3 class="font-headline font-bold text-lg mb-6">Characters</h3>
+<div class="space-y-4">
+<!-- Toggle Item -->
+<div class="flex items-center justify-between p-3 rounded-2xl bg-surface-container-low/50 hover:bg-surface-container-low transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-xl">uppercase</span>
+</div>
+<div>
+<p class="text-sm font-semibold">Uppercase</p>
+<p class="text-[10px] text-on-surface-variant font-label">A-Z</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary shadow-inner"></div>
+</label>
+</div>
+<!-- Toggle Item -->
+<div class="flex items-center justify-between p-3 rounded-2xl bg-surface-container-low/50 hover:bg-surface-container-low transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high flex items-center justify-center text-tertiary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-xl">123</span>
+</div>
+<div>
+<p class="text-sm font-semibold">Numbers</p>
+<p class="text-[10px] text-on-surface-variant font-label">0-9</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-tertiary"></div>
+</label>
+</div>
+<!-- Toggle Item -->
+<div class="flex items-center justify-between p-3 rounded-2xl bg-surface-container-low/50 hover:bg-surface-container-low transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high flex items-center justify-center text-secondary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-xl">alternate_email</span>
+</div>
+<div>
+<p class="text-sm font-semibold">Symbols</p>
+<p class="text-[10px] text-on-surface-variant font-label">!@#$</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</div>
+</div>
+<!-- Info Box -->
+<div class="bg-gradient-to-br from-secondary/20 to-primary/10 rounded-3xl p-6 border border-white/5 relative group overflow-hidden">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-secondary mb-4 block" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<h4 class="font-headline font-bold text-sm mb-2 text-white">Quantum Resistance</h4>
+<p class="text-xs text-on-surface/70 leading-relaxed">Our entropy pool is derived from atmospheric noise and cryptographic hardware interrupts for maximum unpredictability.</p>
+</div>
+<!-- Decorative Graphic -->
+<div class="absolute -bottom-4 -right-4 opacity-20 group-hover:scale-110 transition-transform duration-700">
+<span class="material-symbols-outlined text-8xl">hub</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Section: History or Extra features -->
+<section class="mt-12">
+<div class="flex items-center justify-between mb-6">
+<h2 class="font-headline font-bold text-xl">Recent Generations</h2>
+<button class="text-xs font-label uppercase tracking-widest text-primary hover:underline">Clear History</button>
+</div>
+<div class="space-y-2">
+<div class="flex items-center justify-between p-4 rounded-2xl bg-surface-container border border-outline-variant/5 hover:bg-surface-bright transition-colors cursor-pointer group">
+<span class="font-label text-sm opacity-60 group-hover:opacity-100 transition-opacity">7kL#92m_XpQ1</span>
+<div class="flex items-center gap-4">
+<span class="text-[10px] font-label text-on-surface-variant">2 MIN AGO</span>
+<span class="material-symbols-outlined text-lg text-outline">content_copy</span>
+</div>
+</div>
+<div class="flex items-center justify-between p-4 rounded-2xl bg-surface-container border border-outline-variant/5 hover:bg-surface-bright transition-colors cursor-pointer group">
+<span class="font-label text-sm opacity-60 group-hover:opacity-100 transition-opacity">bN$22-vYt8*Uv</span>
+<div class="flex items-center gap-4">
+<span class="text-[10px] font-label text-on-surface-variant">15 MIN AGO</span>
+<span class="material-symbols-outlined text-lg text-outline">content_copy</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Shell -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-[#111127]/80 backdrop-blur-xl bg-gradient-to-t from-transparent to-[#46465c]/10 shadow-[0_-4px_20px_rgba(0,0,0,0.5)] rounded-t-2xl md:hidden">
+<a class="flex flex-col items-center justify-center text-emerald-400 bg-emerald-400/10 rounded-xl px-4 py-1 blur-[0.5px] active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="lock" style="font-variation-settings: 'FILL' 1;">lock</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest mt-1">Vault</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#e5e3ff]/50 px-4 py-1 hover:text-emerald-300 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="rebase_edit">rebase_edit</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest mt-1">Generator</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#e5e3ff]/50 px-4 py-1 hover:text-emerald-300 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="verified_user">verified_user</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest mt-1">Security</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#e5e3ff]/50 px-4 py-1 hover:text-emerald-300 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest mt-1">Settings</span>
+</a>
+</nav>
+<!-- Floating Security Tag (Decorative) -->
+<div class="fixed bottom-8 right-8 hidden md:flex items-center gap-2 bg-surface-container-high/80 backdrop-blur-md px-4 py-2 rounded-full border border-primary/20 glow-primary">
+<div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div>
+<span class="font-label text-[10px] uppercase tracking-tighter text-on-surface-variant">Live Encryption Active</span>
+</div>
+</body></html>
